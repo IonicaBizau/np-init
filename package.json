@@ -3,8 +3,14 @@
   "version": "1.0.10",
   "description": "Easily start a npm package from scratch.",
   "main": "lib/index.js",
+  "bin": {
+    "np-init": "bin/np-init.js"
+  },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.13"
   },
   "repository": {
     "type": "git",
@@ -22,20 +28,11 @@
   },
   "homepage": "https://github.com/IonicaBizau/np-init#readme",
   "dependencies": {
-    "abs": "^1.2.1",
-    "array-unique": "^0.2.1",
-    "find-value": "^1.0.1",
-    "fullname": "^3.0.0",
-    "gry": "^5.0.0",
-    "js-templates": "^1.0.1",
-    "one-by-one": "^3.1.0",
-    "package-json-path": "^1.0.0",
-    "packy": "^1.0.0",
-    "r-json": "^1.2.1",
-    "streamp": "^2.2.1",
-    "ul": "^5.2.1",
-    "w-package-json": "^1.0.0",
-    "worder": "^1.0.1"
+    "fullname": "^5.0.0",
+    "gry": "^6.1.1",
+    "js-templates": "^1.0.12",
+    "packy": "^1.2.11",
+    "worder": "^1.1.2"
   },
   "blah": {
     "cli": "np-init-cli"

@@ -8,12 +8,14 @@ init({
   , dirname: `${__dirname}/result`
 }, (err, data) => {
     console.log(err || data);
+}).on("step", ({ title, index, total }) => {
+    console.log(`[${index + 1}/${total}] ${title}`);
 });
 // $ tree result
 // result/
 // ├── example
-// │   └── index.js
+// │   └── index.js
 // ├── lib
-// │   └── index.js
+// │   └── index.js
 // └── package.json
 // 2 directories, 3 files
