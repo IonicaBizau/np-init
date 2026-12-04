@@ -25,7 +25,7 @@ Then, run `np-init --help` to see what the CLI tool can do.
 ```
 $ np-init --help
 
-np-init v2.0.0 — easily start a npm package from scratch.
+np-init v3.0.0 — easily start a npm package from scratch.
 
 Usage
   $ np-init [name] [options]
